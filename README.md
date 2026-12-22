@@ -24,7 +24,7 @@ Most of my current business software is proprietary; its source code and data re
 | **Automation & integration** | REST APIs · ETL · Playwright · Selenium |
 | **Infrastructure & tooling** | Docker · Linux · NGINX · Git · GitHub |
 
-**Background:** Data Analytics certificate, Oregon State University
+**Background:** Data Analytics Boot Camp Certificate of Completion, University of Oregon (2023)
 
 ---
 
